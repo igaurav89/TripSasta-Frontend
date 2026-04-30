@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🌍 TripSasta — Smart Travel Planning Platform
 
-## Getting Started
+A modern, fast, and responsive travel web application designed to simplify trip planning and enhance user experience.
 
-First, run the development server:
+https://trip-sasta-frontend.vercel.app
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+About the Project
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+TripSasta is a frontend-focused travel platform that helps users explore destinations, plan trips, and interact with a beautifully designed interface.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The goal of this project is to demonstrate:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Clean UI/UX design principles
+Scalable frontend architecture
+Real-world deployment workflow
 
-## Learn More
+Key Features
+🌐 Fully responsive design (mobile + desktop)
+⚡ Fast and optimized performance
+🧭 Smooth navigation and routing
+🎨 Modern UI with clean layout
+📦 Component-based architecture
+🔥 Deployed with production-ready setup
 
-To learn more about Next.js, take a look at the following resources:
+Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project is deployed using Vercel for seamless CI/CD.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Auto-deploy on every GitHub push
+Global CDN for fast performance
+Free SSL & custom domain support
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
