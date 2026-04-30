@@ -2,7 +2,7 @@
 
 A modern, fast, and responsive travel web application designed to simplify trip planning and enhance user experience.
 
-https://trip-sasta-frontend.vercel.app
+https://trip-sasta.vercel.app/
 
 About the Project
 
@@ -14,6 +14,7 @@ Clean UI/UX design principles
 Scalable frontend architecture
 Real-world deployment workflow
 
+
 Key Features
 🌐 Fully responsive design (mobile + desktop)
 ⚡ Fast and optimized performance
@@ -22,8 +23,8 @@ Key Features
 📦 Component-based architecture
 🔥 Deployed with production-ready setup
 
-Deployment
 
+Deployment
 This project is deployed using Vercel for seamless CI/CD.
 
 Auto-deploy on every GitHub push
